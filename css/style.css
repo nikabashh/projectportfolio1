@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #05000C;
+}
+ul{
+list-style-type: none;
+}
+a{
+text-decoration: none;
+}
+#burger {
+  display: none;
+}
+.container{
+    width:100%;
+    padding: 20px;
+    margin: 0 auto;
+}
